@@ -1,10 +1,16 @@
 # atlas-127-coggplugin
 
-Sound metallicizer & industrializer effect built to turn anything into clanging machinery
+**Toothed metal** · Add metallic overtones with tuned resonators.
+
+![Atlas 127 Toothed metal CLAP editor with Pitch, Alloy, Ring and Blend controls](docs/screenshot.png)
+
+[More in Modulation and pitch](https://github.com/offlineartisan/gedk-atlas#modulation-and-pitch) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [enplasmatic/CoggPlugin](https://github.com/enplasmatic/CoggPlugin) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Sound metallicizer & industrializer effect built to turn anything into clanging machinery
 
 ## Download (Linux & macOS CLAP)
 
