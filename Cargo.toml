@@ -1,6 +1,6 @@
 [package]
 name = "atlas-127-coggplugin"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Sound metallicizer & industrializer effect built to turn anything into clanging machinery"
